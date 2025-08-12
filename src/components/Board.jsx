@@ -1,7 +1,7 @@
 import React from 'react';
 import Column from './Column';
 
-const Board = ({ jobsData, searchTerm, deleteJob, moveJob, sidebarOpen }) => {
+const Board = ({ jobsData, searchTerm, deleteJob, moveJob }) => {
   const columnConfig = {
     applied: { 
       title: 'Applied', 
